@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Fatima! 👋
+### 🤖 AI & Robotics Engineering Student
 
-<!--
-**fatima-adnan/Fatima-adnan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my digital space! I'm a passionate engineering student dedicated to building the bridge between software intelligence and hardware motion.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Current Focus
+- 🧠 **Artificial Intelligence:** Exploring Neural Networks and Data Science using Python.
+- ⚙️ **Robotics:** Mastering C Programming to control sensors and actuators.
+- 🛠️ **Learning Path:** Currently building my foundation in algorithms and electronics.
+
+### 🛠️ Tech Stack & Tools
+* **Languages:** - ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) (AI & Scripting)
+  - ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=blue) (Embedded Systems & Robotics)
+* **Interests:** Machine Learning, Computer Vision, ROS (Robot Operating System).
+
+### 📬 Let's Connect
+- 📸 **Instagram:** [My Journey](https://www.instagram.com/fatimaadnan.21)
+- 💼 **LinkedIn:** [Coming Soon]
+
+---
+*“Code is the soul of the machine, and logic is its heartbeat.”*
